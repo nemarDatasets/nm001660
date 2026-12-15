@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "I Made Agus Wirawan": {},
+    "I Gede Mahendra Darmawiguna": {},
+    "Dechrit Maneetham": {},
+    "Padma Nyoman Crisnapati": {},
+    "Yamin Thwe": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/rjx76wd5v6.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001660",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001660",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Indonesian Motor Imagery Dataset (InMID)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.94 GB (93 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "The Indonesian Motor Imagery Dataset (InMID) is a raw EEG collection from 23 participants, comprising 92 recordings across two phases and two runs each. Signals were acquired from 14 EEG electrodes at 128 Hz together with telemetry, quality and marker channels, and were converted losslessly from EDF to BrainVision in BIDS format. The data support research on EEG-based motor imagery control, such as for exoskeletons.",
+  "methods_description": "Recordings were made with 14 named EEG electrodes plus 44 telemetry, quality, battery, timestamp and marker channels, sampled at 128 Hz. Events were derived from nonzero samples in the MarkerValueInt channel (codes 1 and 3). Source EDF files were converted losslessly to BrainVision without altering signal samples or sampling rate.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "exoskeleton"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "2254740e4355424b47520c92442fd5b2f99ab998c51a1657d0b021fadf5cf2ed"
+}
