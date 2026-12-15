@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Indonesian Motor Imagery Dataset (InMID)",
+  "description": "The Indonesian Motor Imagery Dataset (InMID) contains raw EEG recordings from 23 participants performing motor imagery. There are 92 recordings across two phases and two runs. Each recording has 14 EEG electrodes plus telemetry, quality, battery and marker channels, sampled at 128 Hz. The data were converted from the source EDF files to BIDS (BrainVision format) from the Mendeley Data deposit.",
+  "methods_description": "Recordings were acquired at 128 Hz with 14 named EEG electrodes and 44 telemetry, quality, battery, timestamp and marker channels. Events were derived from nonzero samples in the MarkerValueInt channel, with raw marker values 1 and 3 retained as code1 and code3. Source EDF files were losslessly converted to BrainVision format, with measurement dates shifted and empty header fields cleared.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "I Made Agus Wirawan": {},
     "I Gede Mahendra Darmawiguna": {},
@@ -8,6 +13,25 @@
     "Padma Nyoman Crisnapati": {},
     "Yamin Thwe": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "exoskeleton control"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/rjx76wd5v6.2",
@@ -25,44 +49,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Indonesian Motor Imagery Dataset (InMID)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.94 GB (93 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "The Indonesian Motor Imagery Dataset (InMID) is a raw EEG collection from 23 participants, comprising 92 recordings across two phases and two runs each. Signals were acquired from 14 EEG electrodes at 128 Hz together with telemetry, quality and marker channels, and were converted losslessly from EDF to BrainVision in BIDS format. The data support research on EEG-based motor imagery control, such as for exoskeletons.",
-  "methods_description": "Recordings were made with 14 named EEG electrodes plus 44 telemetry, quality, battery, timestamp and marker channels, sampled at 128 Hz. Events were derived from nonzero samples in the MarkerValueInt channel (codes 1 and 3). Source EDF files were converted losslessly to BrainVision without altering signal samples or sampling rate.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "exoskeleton"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "2254740e4355424b47520c92442fd5b2f99ab998c51a1657d0b021fadf5cf2ed"
+  "source_hash": "36e40ce07f4b8978eb751f86ef57239d1de63600656629c1bc2027f711998e69"
 }
