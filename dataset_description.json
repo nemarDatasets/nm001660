@@ -26,5 +26,6 @@
       "Name": "NEMAR Digestion Framework",
       "Description": "Lossless format conversion from source EDF to BrainVision; signal samples and sampling rate were not altered."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001660"
 }
