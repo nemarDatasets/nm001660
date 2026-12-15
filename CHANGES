@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted all 92 raw EDF recordings from Mendeley Data version 2 to anonymized BrainVision BIDS.
+  - Preserved raw marker codes without assigning undocumented meanings.
+  - Omitted 145 non-recording or derived source files described in README.

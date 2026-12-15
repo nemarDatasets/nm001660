@@ -1,0 +1,83 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-05_ses-phase1_task-motorimagery_run-2_eeg.eeg
+MarkerFile=sub-05_ses-phase1_task-motorimagery_run-2_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=58
+; Sampling interval in microseconds
+SamplingInterval=7812.5
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=TIME_STAMP_s,,0.1,n/a
+Ch2=TIME_STAMP_ms,,0.1,n/a
+Ch3=COUNTER,,0.1,n/a
+Ch4=INTERPOLATED,,0.1,n/a
+Ch5=AF3,,0.1,µV
+Ch6=F7,,0.1,µV
+Ch7=F3,,0.1,µV
+Ch8=FC5,,0.1,µV
+Ch9=T7,,0.1,µV
+Ch10=P7,,0.1,µV
+Ch11=O1,,0.1,µV
+Ch12=O2,,0.1,µV
+Ch13=P8,,0.1,µV
+Ch14=T8,,0.1,µV
+Ch15=FC6,,0.1,µV
+Ch16=F4,,0.1,µV
+Ch17=F8,,0.1,µV
+Ch18=AF4,,0.1,µV
+Ch19=RAW_CQ,,0.1,n/a
+Ch20=BATTERY,,0.1,n/a
+Ch21=BATTERY_PERCENT,,0.1,n/a
+Ch22=MarkerIndex,,0.1,n/a
+Ch23=MarkerType,,0.1,n/a
+Ch24=MarkerValueInt,,0.1,n/a
+Ch25=MARKER_HARDWARE,,0.1,n/a
+Ch26=CQ_AF3,,0.1,n/a
+Ch27=CQ_F7,,0.1,n/a
+Ch28=CQ_F3,,0.1,n/a
+Ch29=CQ_FC5,,0.1,n/a
+Ch30=CQ_T7,,0.1,n/a
+Ch31=CQ_P7,,0.1,n/a
+Ch32=CQ_O1,,0.1,n/a
+Ch33=CQ_O2,,0.1,n/a
+Ch34=CQ_P8,,0.1,n/a
+Ch35=CQ_T8,,0.1,n/a
+Ch36=CQ_FC6,,0.1,n/a
+Ch37=CQ_F4,,0.1,n/a
+Ch38=CQ_F8,,0.1,n/a
+Ch39=CQ_AF4,,0.1,n/a
+Ch40=CQ_Overall,,0.1,n/a
+Ch41=EQ_SampleRateQua,,0.1,n/a
+Ch42=EQ_OVERALL,,0.1,n/a
+Ch43=EQ_AF3,,0.1,n/a
+Ch44=EQ_F7,,0.1,n/a
+Ch45=EQ_F3,,0.1,n/a
+Ch46=EQ_FC5,,0.1,n/a
+Ch47=EQ_T7,,0.1,n/a
+Ch48=EQ_P7,,0.1,n/a
+Ch49=EQ_O1,,0.1,n/a
+Ch50=EQ_O2,,0.1,n/a
+Ch51=EQ_P8,,0.1,n/a
+Ch52=EQ_T8,,0.1,n/a
+Ch53=EQ_FC6,,0.1,n/a
+Ch54=EQ_F4,,0.1,n/a
+Ch55=EQ_F8,,0.1,n/a
+Ch56=EQ_AF4,,0.1,n/a
+Ch57=CQ_CMS,,0.1,n/a
+Ch58=CQ_DRL,,0.1,n/a
+
+[Comment]
+

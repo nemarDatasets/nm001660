@@ -1,0 +1,21 @@
+{
+  "onset": {
+    "Description": "Event onset derived from each EDF MarkerValueInt channel."
+  },
+  "duration": {
+    "Description": "Event duration; source marker samples are instantaneous."
+  },
+  "trial_type": {
+    "Description": "Raw nonzero MarkerValueInt code. Code meanings were not documented upstream.",
+    "Levels": {
+      "code1": "Raw source code 1; meaning not documented upstream.",
+      "code3": "Raw source code 3; meaning not documented upstream."
+    }
+  },
+  "value": {
+    "Description": "Raw nonzero integer value from the source MarkerValueInt channel."
+  },
+  "sample": {
+    "Description": "Zero-based event sample in the deposited recording."
+  }
+}

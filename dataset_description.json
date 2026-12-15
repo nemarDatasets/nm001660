@@ -1,0 +1,30 @@
+{
+  "Name": "Indonesian Motor Imagery Dataset (InMID)",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "I Made Agus Wirawan",
+    "I Gede Mahendra Darmawiguna",
+    "Dechrit Maneetham",
+    "Padma Nyoman Crisnapati",
+    "Yamin Thwe"
+  ],
+  "EthicsApprovals": [
+    "The Research Ethics Committee Faculty of Medicine Universitas Pendidikan Ganesha, in an effort to protect the basic right and welfare of the research subject and to ensure that research operates in accordance with International Conference on Harmonisation – Good Clinical Practice (ICH-GCP) guidelines and other applicable and regulations, has thoroughly reviewed and approved a research proposal entitled: “Eeg-Based Control For Imagery Motor Signal Of Exoskeleton”"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/rjx76wd5v6/2",
+      "DOI": "doi:10.17632/rjx76wd5v6.2",
+      "Version": "2"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR Digestion Framework",
+      "Description": "Lossless format conversion from source EDF to BrainVision; signal samples and sampling rate were not altered."
+    }
+  ]
+}
